@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.savemeicon {
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  margin-left: 5px;
+}
+
+.view-icon {
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+}
+
+
+.Container {
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #fff5d7;
+  padding-bottom: 20px;
+}
+
+.inputSection {
+  background-color: rgb(55, 107, 55);
+  height: 200px;
+  width: 70vw;
+  margin: auto;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+p {
+  color: white;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.inputSection h2 {
+  margin: 1px;
+}
+
+
+
+input {
+  border: 2px solid green;
+  width: 70%;
+  border-radius: 10px;
+  outline: none;
+  padding: 3px;
+  height: 40px;
+}
+
+.inputs {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 8px;
+}
+
+
+.inputs input {
+  height: 40px;
+  width: 250px;
+  margin: 3px;
+}
+
+.colorGreen {
+  color: rgb(3, 86, 3);
+}
+
+input::placeholder {
+  font-size: 16px;
+}
+
+.saveme {
+  height: 30px;
+  width: 100px;
+  background-color: green;
+  padding: 5px;
+  font-weight: 500;
+  border: 2px solid white;
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 5px;
+}
+
+.savemeincon {
+  height: 25px;
+  width: 50px;
+}
+
+.passwordWrapper {
+  position: relative;
+  display: inline-block;
+  width: 280px; 
+}
+
+.passwordWrapper input {
+  width: 100%;
+  padding-right: 15px; 
+}
+
+.viewIconInside {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #333;
+  font-size: 15px;
+}
+
+/* Table Styling */
+.passwords {
+  width: 80vw;
+  max-width: 1200px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.passwords h1 {
+  color: rgb(55, 107, 55);
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: rgb(55, 107, 55);
+}
+
+thead th {
+  color: white;
+  font-weight: 600;
+  padding: 15px 20px;
+  text-align: center;
+  font-size: 18px;
+  border-bottom: 2px solid rgb(45, 97, 45);
+}
+
+tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody td {
+  padding: 12px 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  word-break: break-word;
+  max-width: 200px;
+  font-size: 18px;
+}
+
+tbody td:first-child {
+  font-weight: 500;
+  color: rgb(55, 107, 55);
+}
+
+/* Empty state styling */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-style: italic;
+}
+
+.empty-state p {
+  font-size: 16px;
+  color: #888;
+  margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .passwords {
+    width: 95vw;
+    margin: 20px auto;
+  }
+  .passwords h1 {
+    font-size: 20px;
+  }
+  thead th,
+  tbody td {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+  tbody td {
+    max-width: 120px;
+  }
+  .table-container {
+    padding: 15px;
+  }
+  .inputs {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+  .inputs input, .passwordWrapper, .passwordWrapper input {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+  .saveme {
+    width: 100% !important;
+    margin: 8px 0 0 0 !important;
+  }
+}
